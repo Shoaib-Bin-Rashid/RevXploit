@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revxploit"
+version = "0.1.0"
+authors = [{ name = "Shoaib Bin Rashid (R3D_XplOiT)" }]
+description = "Fast, dependency-free static reverse-engineering triage CLI for ELF/PE/Mach-O binaries"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["reverse-engineering", "malware", "ctf", "elf", "pe", "mach-o", "static-analysis"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/Shoaib-Bin-Rashid/RevXploit"
+
+[project.scripts]
+revxploit = "revxploit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["revxploit*"]
